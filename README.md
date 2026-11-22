@@ -6,8 +6,8 @@
 
 ### Agent工程
 
+- [模型前端审美与多媒体创作能力评测调研](./Agent工程/2026-11-22-模型前端审美与多媒体创作能力评测.md)（2026-11-22）：核查代码动画、Three.js、Blender 和实拍剪辑的公开提示词库，附可直达的原题、三条中文速测题与社区成品对照。
 - [Anthropic 与 OpenAI 的 Agent 沟通技巧调研](./Agent工程/2026-11-20-Anthropic与OpenAI的Agent沟通技巧.md)（2026-11-20）：核查近两个月的团队文章、热门 X 原帖和 Codex 提交，整理任务目标、思考投入、验收证据、自主范围与中途纠偏的中文示例。
-- [模型前端审美与多媒体创作能力评测调研](./Agent工程/2026-11-19-模型前端审美与多媒体创作能力评测.md)（2026-11-19）：核查网页审美、交互、代码动画、实拍剪辑和可编辑三维场景的 GitHub 基准，整理发布日五题、交付物与评分方法。
 - [Magpie 与 CC Switch 对比调研](./Agent工程/2026-11-17-Magpie与CC-Switch对比.md)（2026-11-17）：复查最新发布与稳定频道，比较统一网关、客户端路由及聚合矩阵、Claude 订阅账号、可还原与不可逆脱敏、WSL 和远程部署，并修正旧稿的 Desktop 聚合范围。
 - [AI 与 Agent 三维建模技术及连接方式调研](./Agent工程/2026-11-15-AI与Agent三维建模技术及连接方式.md)（2026-11-15）：区分视觉网格、参数化 CAD 与生成式 3D，比较 Blender、CadQuery/build123d、FreeCAD、Zoo 和云端生成接口，给出 CLI、Python、MCP、HTTP 的接入方式与试做验收建议。
 - [Agent Browser、Playwright、ego lite 与 Chrome MCP：面向 Agent 的浏览器工具选型](./Agent工程/2026-10-24-Agent-Browser-Playwright-ego-lite与Chrome-MCP选型.md)（2026-10-24）：区分 CLI、代码库、浏览器与 MCP 入口，核查两组厂商基准、登录复用和失败恢复，按任务完成率、Token 与成功结果成本给出选型建议，并保留 CLI、Skills、MCP 和测试 Agent 的接入示例。
