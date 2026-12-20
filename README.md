@@ -32,6 +32,7 @@
 
 ### AI内容创作
 
+- [GNM 单图与视频三维表情头模及视频制作接入](./AI内容创作/2026-12-20-GNM单图视频三维表情头模与视频制作接入.md)（2026-12-20）：核查 Google GNM Prediction 的 729 个二维脸部/口腔点、视频共享身份拟合与 68 个 OpenXR 表情通道，并评估接入 UE5、Blender、Three.js 的数据转换、部署成本和制作边界。
 - [Roblox 建模、素材处理与动画视频制作](./AI内容创作/2026-12-10-Roblox建模、素材处理与动画视频制作.md)（2026-12-10）：核查建模、素材获取与导入、角色动画和创作者流程，结合本地参考片及动作源码提出个人开发者的 Agent 制片方案。
 - [Stickman Video Director 火柴人视频制作流程](./AI内容创作/2026-12-08-Stickman-Video-Director火柴人视频制作流程.md)（2026-12-08）：拆解 Codex 安装、两种视频引擎和 18 个主画风，说明 B6 如何制作 Rick’s Clips 风格动画，并在 Windows 验证 B1 本地预览与字幕。
 - [OpenAI GPT Image 2、2.5 Sunburst 与 2.6 Sunburst 对比](./AI内容创作/2026-11-27-OpenAI-GPT-Image-2、2.5与2.6-Sunburst对比.md)（2026-11-27）：核对三代生图和编辑能力、文生图与编辑盲评、API 和费用差异，以及旧款的关闭日期。
